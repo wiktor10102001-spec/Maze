@@ -10,9 +10,7 @@ namespace MazeGame
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-
-            MazeData data = new MazeData();
-            Application.Run(new MainMenuForm(data));
+            Application.Run(new MainForm());
         }
     }
 }

@@ -24,5 +24,8 @@ namespace MazeGame
                 for (int j = 0; j <= Cells; j++)
                     HorizontalWalls[i, j] = (j == 0 || j == Cells);
         }
+
+        public string ToJson() => System.Text.Json.JsonSerializer.Serialize(this);
+        public static MazeData FromJson(string json) => System.Text.Json.JsonSerializer.Deserialize<MazeData>(json);
     }
 }

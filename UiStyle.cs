@@ -9,6 +9,8 @@ namespace MazeGame
         public static Color GridColor = Color.FromArgb(40, 40, 50);
         public static Color AccentColor = Color.FromArgb(0, 255, 200); // Неоновий
         public static Color TextColor = Color.White;
+        public static Color ItemColor = Color.FromArgb(255, 200, 0); // Золотистий для предметів
+        public static Color TooltipBack = Color.FromArgb(45, 45, 50);
 
         public static void ApplyButtonStyle(Button b)
         {
