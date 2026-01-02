@@ -1,0 +1,7 @@
+# Visual Studio עטלקאסמג³ פאיכט
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
